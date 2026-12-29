@@ -1,106 +1,99 @@
 # Resources for the case when you are offline
 
-Direct download links to ZIM files. You open them without internet in the free [Kiwix app](https://kiwix.org/en/applications/).
+Direct download links to free PDF books and manuals in English.
 
-<!-- files -->
+## PDF reader for Android
 
-## Survival and emergencies
+| Download | Size | What it is |
+|---|---:|---|
+| [MuPDF viewer, APK](https://f-droid.org/repo/com.artifex.mupdf.viewer.app_270.apk) | 17 MB | Free, open source, no ads, works without internet. Needs Android 5 or newer. |
 
-| Download | Size | Version | What is inside |
-|---|---:|---|---|
-| [Post Disaster Resource Library](https://download.kiwix.org/zim/other/zimgit-post-disaster_en_2024-05.zim) | 645 MB | 2024-05 | About 107 PDF books and leaflets: army survival manuals, first aid, water, food storage, foraging, traps, shelter, knots, nuclear emergencies. It already includes the four small libraries for water, food, medicine and knots below. |
-| [US Army publications](https://download.kiwix.org/zim/zimit/armypubs_en_all_2024-12.zim) | 8.2 GB | 2024-12 | Field manuals and other official publications of the US Army. |
-| [Ready.gov](https://download.kiwix.org/zim/zimit/ready.gov_en_all_2026-10.zim) | 2.1 GB | 2026-10 | US government advice for floods, fires, storms, power cuts and other emergencies, with plans and kit lists. |
-| [Be ready UK](https://download.kiwix.org/zim/zimit/beready.campaign.gov.uk_en_all_2026-11a.zim) | 166 MB | 2026-11 | Short UK government advice on preparing a household. |
-| [The Great Outdoors Q&A](https://download.kiwix.org/zim/stack_exchange/outdoors.stackexchange.com_en_all_2026-10.zim) | 142 MB | 2026-10 | Questions and answers about camping, hiking, cold, animals and gear. |
-| [TruePrepper](https://download.kiwix.org/zim/other/trueprepper.com_en_all_2026-05.zim) | 1.4 GB | 2026-05 | Articles about supplies, kits and planning. |
-| [A Library of Knots](https://download.kiwix.org/zim/other/zimgit-knots_en_2024-08.zim) | 28 MB | 2024-08 | 11 PDF books about knots, splices, lashings and rope ladders. |
+## Survival
 
-## Water
+| Download | Size | What is inside |
+|---|---:|---|
+| [Survival, ATP 3-50.21](https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN12086_ATP%203-50x21%20FINAL%20WEB%202.pdf) | 24 MB | US Army, 2018. Shelter, water, fire, food, plants and navigation in different climates. |
+| [Survival Manual, FM 21-76](https://archive.org/download/Fm21-76SurvivalManual/FM21-76_SurvivalManual.pdf) | 3 MB | The older US Army manual, with chapters about edible and poisonous plants. |
+| [Mountain and cold weather operations, ATP 3-90.97](https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/atp3_90x97.pdf) | 2 MB | US Army, 2016. Moving and staying healthy in cold and high places. |
+| [Jungle operations, FM 90-5](https://archive.org/download/milmanual-fm-90-5-jungle-operations/fm_90-5_jungle_operations.pdf) | 16 MB | US Army. Living and moving in the jungle. |
+| [Map reading and land navigation, FM 3-25.26](https://archive.org/download/milmanual-fm-3-25.26-map-reading-and-land-navigation/fm_3-25.26_map_reading_and_land_navigation.pdf) | 24 MB | US Army. Map, compass and finding the way without them. |
+| [Military mountaineering, TC 3-97.61](https://archive.org/download/military-mountaineering-tc-3-97.61-november-2025/Military%20Mountaineering%20TC%203-97.61%20%28November%202025%29.pdf) | 34 MB | US Army, November 2025. Ropes, knots, climbing and moving on snow. |
 
-| Download | Size | Version | What is inside |
-|---|---:|---|---|
-| [Water Treatment Library](https://download.kiwix.org/zim/other/zimgit-water_en_2024-08.zim) | 21 MB | 2024-08 | 7 PDF documents: purifying water in an emergency, distillation, giardia, finding ground water by plants. |
+## Home and emergencies
+
+| Download | Size | What is inside |
+|---|---:|---|
+| [Are You Ready?](https://www.ready.gov/sites/default/files/2021-11/are-you-ready-guide.pdf) | 4 MB | FEMA, 2020. A plan for the family and what to do in different disasters. |
+| [Hazard information sheets](https://www.ready.gov/sites/default/files/2025-02/fema_full-suite-hazard-info-sheets.pdf) | 4 MB | FEMA, 2024. Short sheets for floods, storms, fires, power cuts and other dangers. |
+| [Emergency supply list](https://www.ready.gov/sites/default/files/2020-03/ready_emergency-supply-kit-checklist.pdf) | 0.2 MB | Ready.gov. Two pages, good for printing. |
+| [Family communication plan](https://www.ready.gov/sites/default/files/2025-06/family-communication-plan_fillable-card.pdf) | 0.6 MB | Ready.gov. A form with contacts and meeting places. |
+| [Prepare your pets for disasters](https://www.ready.gov/sites/default/files/2021-05/ready_prepare-pets-for-disasters.pdf) | 2 MB | Ready.gov. Two pages. |
+| [CERT Basic Training manual](https://www.portland.gov/pbem/neighborhood-emergency-teams/documents/fema-cert-basic-training-participant-manual/download) | 6 MB | FEMA, 2019. Fire safety, light search and rescue, first medical help and working as a team. |
+| [Nuclear War Survival Skills](https://archive.org/download/NuclearWarSurvivalSkills_201405/nwss.pdf) | 20 MB | Cresson Kearny, 1987 edition. Shelters, ventilation, water, food and a home-made radiation meter. |
 
 ## Medicine
 
-| Download | Size | Version | What is inside |
-|---|---:|---|---|
-| [Medical Library](https://download.kiwix.org/zim/other/zimgit-medicine_en_2024-08.zim) | 70 MB | 2024-08 | 12 PDF books, such as Where There Is No Doctor, Where There Is No Dentist, A Book for Midwives and Emergency War Surgery. |
-| [Military medicine manuals](https://download.kiwix.org/zim/zimit/irp.fas.org_en_military-medicine_2026-10.zim) | 65 MB | 2026-10 | 25 PDF manuals: first aid, bandaging, childbirth, field sanitation, dental care, the special forces medical handbook. |
-| [WikiMed without pictures](https://download.kiwix.org/zim/wikipedia/wikipedia_en_medicine_nopic_2026-10.zim) | 1.0 GB | 2026-10 | The medical articles of Wikipedia, full text. |
-| [WikiMed with pictures](https://download.kiwix.org/zim/wikipedia/wikipedia_en_medicine_maxi_2026-10.zim) | 1.9 GB | 2026-10 | The same articles with pictures. |
-| [MDWiki](https://download.kiwix.org/zim/other/mdwiki_en_all_maxi_2025-11.zim) | 2.3 GB | 2025-11 | Health articles edited by the medical volunteers of Wikipedia. |
-| [MedlinePlus](https://download.kiwix.org/zim/zimit/medlineplus.gov_en_all_2025-01.zim) | 1.9 GB | 2025-01 | Diseases, symptoms and medicines in plain language, from the US National Library of Medicine. |
-| [NHS Medicines A to Z](https://download.kiwix.org/zim/zimit/nhs.uk_en_medicines_2026-09b.zim) | 15 MB | 2026-09 | What common medicines do, and how and when to take them. |
-| [Borden Institute](https://download.kiwix.org/zim/zimit/medcoe.army.mil_en_borden_2026-12c.zim) | 6.1 GB | 2026-12 | Textbooks of military medicine, written for doctors. |
-| [WikiVet](https://download.kiwix.org/zim/other/wikivet.net_en_all_maxi_2026-07a.zim) | 57 MB | 2026-07 | Veterinary encyclopedia, for people with animals. |
+| Download | Size | What is inside |
+|---|---:|---|
+| [Tactical casualty care and first aid, ATP 4-02.11](https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46159-ATP_4-02.11-000-WEB-1.pdf) | 13 MB | US Army, March 2026. Bleeding, breathing, burns, fractures, moving the injured. |
+| [First aid in armed conflicts](https://www.icrc.org/en/doc/assets/files/other/icrc-002-0870.pdf) | 6 MB | International Committee of the Red Cross, 2006. |
+| [Where There Is No Doctor: first aid chapter](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2025/en_wtnd_2025_10.pdf) | 0.9 MB | Hesperian, 2025 edition. The other chapters are free [on their page](https://languages.hesperian.org/pages/en/pdf.html). |
+| [Special Operations Forces Medical Handbook](https://archive.org/download/SOFMH2001/SOFMH2001.pdf) | 39 MB | US military, 2001. Written for trained medics. |
+| [The Ship's Medicine Chest and Medical Aid at Sea](https://archive.org/download/gov.law.usphs.ships.2003/usphs.ships.2003.pdf) | 4 MB | US Public Health Service, 2003. Care when no doctor is near. |
+| [Field hygiene and sanitation, TC 4-02.3](https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc4_02x3.pdf) | 0.4 MB | US Army, 2015. Clean water, toilets, waste, insects. |
 
-## Food, garden and farm
+## Water
 
-| Download | Size | Version | What is inside |
-|---|---:|---|---|
-| [Food for Preppers](https://download.kiwix.org/zim/other/zimgit-food-preparation_en_2025-04.zim) | 98 MB | 2025-04 | 17 PDF books about canning, drying, fermenting, preserving meat and fish, and cooking outdoors. |
-| [USDA Guide to Home Canning](https://download.kiwix.org/zim/other/usda-2015_en_2025-04.zim) | 20 MB | 2025-04 | The official US guide to canning food safely. |
-| [Gardening Q&A](https://download.kiwix.org/zim/stack_exchange/gardening.stackexchange.com_en_all_2026-10.zim) | 933 MB | 2026-10 | Questions and answers about plants, soil and pests. |
-| [Gardenology](https://download.kiwix.org/zim/other/gardenology.org_en_all_full_2026-12.zim) | 114 MB | 2026-12 | Encyclopedia of plants and gardening. |
-| [Project Gutenberg: agriculture](https://download.kiwix.org/zim/books/gutenberg_en_lcc-s_2026-11a.zim) | 3.4 GB | 2026-11 | Old public domain books about farming, animals, hunting and fishing. |
-| [Cooking Q&A](https://download.kiwix.org/zim/stack_exchange/cooking.stackexchange.com_en_all_2026-10.zim) | 238 MB | 2026-10 | Questions and answers about cooking, storage and food safety. |
-| [Public Domain Recipes](https://download.kiwix.org/zim/zimit/publicdomainrecipes.com_en_all_2026-11.zim) | 17 MB | 2026-11 | A small collection of simple recipes. |
+| Download | Size | What is inside |
+|---|---:|---|
+| [Emergency disinfection of drinking water](https://19january2021snapshot.epa.gov/sites/static/files/2017-09/documents/emergency_disinfection_of_drinking_water_sept2017.pdf) | 0.8 MB | EPA, 2017. Two pages about boiling and bleach, with doses. |
+| [Wells construction](https://www.govinfo.gov/content/pkg/GOVPUB-PE1-PURL-gpo174254/pdf/GOVPUB-PE1-PURL-gpo174254.pdf) | 1 MB | Peace Corps. Digging and drilling a well by hand. |
+| [Small scale irrigation systems](https://files.peacecorps.gov/documents/R0010_Small_Scale_Irrigation_Systems.pdf) | 0.8 MB | Peace Corps, 1983. |
 
-## Building, energy and repair
+## Keeping food
 
-| Download | Size | Version | What is inside |
-|---|---:|---|---|
-| [CD3WD](https://download.kiwix.org/zim/zimit/cd3wdproject.org_en_all_2026-11.zim) | 573 MB | 2026-11 | More than 900 technical documents about low-cost farming, building, water and small industry. |
-| [Appropedia](https://download.kiwix.org/zim/other/appropedia_en_all_maxi_2026-02.zim) | 582 MB | 2026-02 | Wiki of low-cost projects: water filters, stoves, building, solar. |
-| [energypedia](https://download.kiwix.org/zim/other/energypedia_en_all_maxi_2026-06.zim) | 800 MB | 2026-06 | Wiki about solar, wind, small hydro, biogas and cooking energy. |
-| [Low-tech Magazine](https://download.kiwix.org/zim/zimit/solar.lowtechmagazine.com_mul_all_2025-01.zim) | 701 MB | 2025-01 | Long articles about old and simple technology which still works. |
-| [iFixit](https://download.kiwix.org/zim/ifixit/ifixit_en_all_2026-12.zim) | 4.3 GB | 2026-12 | Repair guides with photos for phones, computers, appliances and cars. |
-| [Home Improvement Q&A](https://download.kiwix.org/zim/stack_exchange/diy.stackexchange.com_en_all_2026-10.zim) | 2.1 GB | 2026-10 | Wiring, plumbing, heating, walls and roofs. |
-| [Motor Vehicle Mechanics Q&A](https://download.kiwix.org/zim/stack_exchange/mechanics.stackexchange.com_en_all_2026-10.zim) | 342 MB | 2026-10 | Finding and fixing faults in cars and motorcycles. |
-| [Bicycles Q&A](https://download.kiwix.org/zim/stack_exchange/bicycles.stackexchange.com_en_all_2026-10.zim) | 499 MB | 2026-10 | Bicycle repair and parts. |
-| [Woodworking Q&A](https://download.kiwix.org/zim/stack_exchange/woodworking.stackexchange.com_en_all_2026-10.zim) | 107 MB | 2026-10 | Tools, joints, wood and glue. |
-| [Electronics Q&A](https://download.kiwix.org/zim/stack_exchange/electronics.stackexchange.com_en_all_2026-10.zim) | 4.3 GB | 2026-10 | Circuits, batteries, power supplies and repair. |
-| [WikiCiv](https://download.kiwix.org/zim/other/wikiciv_en_all_maxi_2025-11.zim) | 5 MB | 2025-11 | A small wiki about making basic technology from raw materials. |
+| Download | Size | What is inside |
+|---|---:|---|
+| [Home canning: introduction](https://nchfp.uga.edu/papers/guide/INTRO_HomeCanrev0715.pdf) | 0.5 MB | USDA, 2015. Read it with part 1 first. |
+| [Home canning 1: principles](https://nchfp.uga.edu/papers/guide/GUIDE01_HomeCan_rev0715.pdf) | 4 MB | USDA, 2015. How to can food safely. |
+| [Home canning 2: fruit](https://nchfp.uga.edu/papers/guide/GUIDE02_HomeCan_rev0715.pdf) | 1 MB | USDA, 2015. |
+| [Home canning 3: tomatoes](https://nchfp.uga.edu/papers/guide/GUIDE03_HomeCan_rev0715.pdf) | 1.0 MB | USDA, 2015. |
+| [Home canning 4: vegetables](https://nchfp.uga.edu/papers/guide/GUIDE04_HomeCan_rev0715.pdf) | 2 MB | USDA, 2015. |
+| [Home canning 5: poultry, meat and seafood](https://nchfp.uga.edu/papers/guide/GUIDE05_HomeCan_rev0715.pdf) | 1 MB | USDA, 2015. |
+| [Home canning 6: fermented and pickled food](https://nchfp.uga.edu/papers/guide/GUIDE06_HomeCan_rev0715.pdf) | 3 MB | USDA, 2015. |
+| [Home canning 7: jams and jellies](https://nchfp.uga.edu/papers/guide/GUIDE07_HomeCan_rev0715.pdf) | 1 MB | USDA, 2015. |
+| [Small scale trout processing](https://www.fao.org/fishery/docs/DOCUMENT/sec/CACFish/publications/trout_processing_en.pdf) | 0.9 MB | FAO. Salting, smoking, drying and freezing fish. |
 
-## Radio
+## Growing food and keeping animals
 
-| Download | Size | Version | What is inside |
-|---|---:|---|---|
-| [Amateur Radio Q&A](https://download.kiwix.org/zim/stack_exchange/ham.stackexchange.com_en_all_2026-10.zim) | 77 MB | 2026-10 | Antennas, propagation, radios and rules. |
+| Download | Size | What is inside |
+|---|---:|---|
+| [Intensive vegetable gardening](https://files.peacecorps.gov/documents/R0025-Intensive-Vegetable-Gardening.pdf) | 5 MB | Peace Corps. |
+| [Vegetable seed saving](https://pubs.nmsu.edu/_h/H262.pdf) | 3 MB | New Mexico State University. |
+| [Traditional field crops](https://files.peacecorps.gov/documents/M0013_Traditional-Field-Crops.pdf) | 1 MB | Peace Corps. Maize, sorghum, millet, peanuts and beans. |
+| [Soil and water conservation for small farms](https://files.peacecorps.gov/documents/R0084-Soil-Water-Conservation-Small-Farm-Development-Tropics.pdf) | 14 MB | Peace Corps. Written for the tropics. |
+| [Practical poultry raising](https://files.peacecorps.gov/documents/M0011-Practical-Poultry-Raising.pdf) | 8 MB | Peace Corps, 2015. |
+| [Rabbit production](https://files.peacecorps.gov/documents/R0041-Complete-Handbook-Backyard-Rabbit-Production.pdf) | 10 MB | Peace Corps. |
+| [Small scale beekeeping](https://archive.org/download/ERIC_ED241775/ERIC_ED241775.pdf) | 2 MB | Peace Corps. |
 
-## Maps and places
+## Building and repair
 
-| Download | Size | Version | What is inside |
-|---|---:|---|---|
-| [Map of Europe](https://download.kiwix.org/zim/maps/maps_en_europe_2026-08.zim) | 26.7 GB | 2026-08 | Offline map with roads and landmarks. |
-| [Map of North America](https://download.kiwix.org/zim/maps/maps_en_north-america_2026-08.zim) | 22.7 GB | 2026-08 | Offline map with roads and landmarks. |
-| [Map of the world](https://download.kiwix.org/zim/maps/maps_en_all_2026-06.zim) | 77.7 GB | 2026-06 | Offline map with roads and landmarks. Single countries are in the [Kiwix maps folder](https://download.kiwix.org/zim/maps/). |
-| [Wikivoyage](https://download.kiwix.org/zim/wikivoyage/wikivoyage_en_all_maxi_2026-12.zim) | 1.1 GB | 2026-12 | Travel guide with towns, transport and local phrases. |
+| Download | Size | What is inside |
+|---|---:|---|
+| [Wood-frame house construction](https://archive.org/download/WoodFrameHouseConstruction/WoodFrameHouseConstruction.pdf) | 13 MB | US Department of Agriculture, 1955. |
+| [Carpentry, FM 5-426](https://archive.org/download/FM5-426/FM5-426.pdf) | 5 MB | US Army, 1995. |
+| [Concrete and masonry, FM 5-428](https://archive.org/download/FM_5_428_C_M_1998/FM%205-428%20Concrete%20and%20Masonry%20%281998%29.pdf) | 4 MB | US Army, 1998. |
+| [Rigging, FM 5-125](https://archive.org/download/RiggingTechniquesProceduresAndApplicationsFM51252001/Rigging%20Techniques%2C%20Procedures%2C%20And%20Applications%20%28FM%205-125%29%282001%29.pdf) | 4 MB | US Army. Ropes, knots, hoists and lifting heavy things. |
+| [Wood Handbook](https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2014/capandtradeprf14/usfswoodhandbook2010.pdf) | 16 MB | US Forest Products Laboratory, 2010. Properties, drying, joints and protection of wood. |
+| [Principles of automotive vehicles, TM 9-8000](https://archive.org/download/tm-9-8000-principles-of-automotive-vehicles-1985/TM9-8000_Principles_of_automotive_vehicles_1985.pdf) | 18 MB | US Army, 1985. How engines, brakes and other car parts work. |
 
-## General knowledge
+## Energy and radio
 
-| Download | Size | Version | What is inside |
-|---|---:|---|---|
-| [Wikipedia in simple English](https://download.kiwix.org/zim/wikipedia/wikipedia_en-simple_all_maxi_2026-09.zim) | 3.1 GB | 2026-09 | Shorter articles in easy English, with pictures. |
-| [Best of Wikipedia](https://download.kiwix.org/zim/wikipedia/wikipedia_en_top_maxi_2026-12.zim) | 7.7 GB | 2026-12 | 50,000 selected articles with pictures. |
-| [Wikipedia, introductions only](https://download.kiwix.org/zim/wikipedia/wikipedia_en_all_mini_2026-09.zim) | 14.4 GB | 2026-09 | Every article, but only the first part of it. |
-| [Wikipedia without pictures](https://download.kiwix.org/zim/wikipedia/wikipedia_en_all_nopic_2026-06.zim) | 52.7 GB | 2026-06 | Every article, full text. |
-| [Wikipedia with pictures](https://download.kiwix.org/zim/wikipedia/wikipedia_en_all_maxi_2026-12.zim) | 130.0 GB | 2026-12 | Everything. |
+| Download | Size | What is inside |
+|---|---:|---|
+| [Microhydropower Handbook, volume 1](https://archive.org/download/fe_Microhydropower_Handbook_1/Microhydropower_Handbook_1.pdf) | 28 MB | US Department of Energy. Planning a small water power plant. |
+| [Microhydropower Handbook, volume 2](https://archive.org/download/fe_Microhydropower_Handbook_2/Microhydropower_Handbook_2.pdf) | 21 MB | US Department of Energy. The second part. |
+| [Field Antenna Handbook](https://archive.org/download/FieldAntennaHandbook/FieldAntennaHandbook.pdf) | 4 MB | US Department of Defense, 1984. Making and placing wire antennas. |
+| [Radio field guide, NIFOG 2.02](https://www.cisa.gov/sites/default/files/2024-12/NIFOG%202.02_508%20FINAL%20VERSION%2012%2003%202024.pdf) | 7 MB | CISA, 2025. US emergency radio channels, connectors and reference tables. |
 
-## Very large
-
-| Download | Size | Version | What is inside |
-|---|---:|---|---|
-| [Survivor Library](https://download.kiwix.org/zim/zimit/survivorlibrary.com_en_all_2026-09.zim) | 220.3 GB | 2026-09 | A very big collection of old books about crafts, farming, medicine and industry before modern technology. |
-
-## Videos
-
-| Download | Size | Version | What is inside |
-|---|---:|---|---|
-| [Learning Self-Reliance](https://download.kiwix.org/zim/videos/lrnselfreliance_en_all_2026-12.zim) | 4.0 GB | 2026-12 | Videos about preparing, survival and keeping bees. |
-| [Urban Prepper](https://download.kiwix.org/zim/videos/urban-prepper_en_all_2026-11a.zim) | 2.2 GB | 2026-11 | Videos about preparing in a city. |
-| [Canadian Prepper: winter](https://download.kiwix.org/zim/videos/canadian-prepper_en_winterprepping_2026-08.zim) | 1.3 GB | 2026-08 | Videos about surviving in winter. |
-
-<!-- /files -->
+Some of these books are old. Compare medical and canning advice with a newer source when you can.
