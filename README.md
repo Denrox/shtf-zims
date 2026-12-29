@@ -1,25 +1,10 @@
-# ZIM files for survival
+# Resources for the case when you are offline
 
-Direct download links to offline books, manuals and wikis in English which can help when there is no internet. All files come from the [Kiwix](https://kiwix.org) library, and I only collect the links here.
-
-A ZIM file is a whole website or a set of books in one file. You open it with the free [Kiwix app](https://kiwix.org/en/applications/) for Android, iOS, Windows, macOS and Linux.
-
-## Where to start
-
-The first three files take 1.8 GB together, so they fit on most phones:
-
-1. Post Disaster Resource Library: survival, first aid, water, food and shelter.
-2. WikiMed without pictures: medical articles.
-3. The Great Outdoors Q&A: practical answers about life outside.
-4. A map of your own country from the [Kiwix maps folder](https://download.kiwix.org/zim/maps/). The size depends on the country.
-
-With more space, add iFixit, Appropedia and one of the Wikipedia files.
-
-## Files
+Direct download links to ZIM files. You open them without internet in the free [Kiwix app](https://kiwix.org/en/applications/).
 
 <!-- files -->
 
-### Survival and emergencies
+## Survival and emergencies
 
 | Download | Size | Version | What is inside |
 |---|---:|---|---|
@@ -31,13 +16,13 @@ With more space, add iFixit, Appropedia and one of the Wikipedia files.
 | [TruePrepper](https://download.kiwix.org/zim/other/trueprepper.com_en_all_2026-05.zim) | 1.4 GB | 2026-05 | Articles about supplies, kits and planning. |
 | [A Library of Knots](https://download.kiwix.org/zim/other/zimgit-knots_en_2024-08.zim) | 28 MB | 2024-08 | 11 PDF books about knots, splices, lashings and rope ladders. |
 
-### Water
+## Water
 
 | Download | Size | Version | What is inside |
 |---|---:|---|---|
 | [Water Treatment Library](https://download.kiwix.org/zim/other/zimgit-water_en_2024-08.zim) | 21 MB | 2024-08 | 7 PDF documents: purifying water in an emergency, distillation, giardia, finding ground water by plants. |
 
-### Medicine
+## Medicine
 
 | Download | Size | Version | What is inside |
 |---|---:|---|---|
@@ -51,7 +36,7 @@ With more space, add iFixit, Appropedia and one of the Wikipedia files.
 | [Borden Institute](https://download.kiwix.org/zim/zimit/medcoe.army.mil_en_borden_2026-12c.zim) | 6.1 GB | 2026-12 | Textbooks of military medicine, written for doctors. |
 | [WikiVet](https://download.kiwix.org/zim/other/wikivet.net_en_all_maxi_2026-07a.zim) | 57 MB | 2026-07 | Veterinary encyclopedia, for people with animals. |
 
-### Food, garden and farm
+## Food, garden and farm
 
 | Download | Size | Version | What is inside |
 |---|---:|---|---|
@@ -63,7 +48,7 @@ With more space, add iFixit, Appropedia and one of the Wikipedia files.
 | [Cooking Q&A](https://download.kiwix.org/zim/stack_exchange/cooking.stackexchange.com_en_all_2026-10.zim) | 238 MB | 2026-10 | Questions and answers about cooking, storage and food safety. |
 | [Public Domain Recipes](https://download.kiwix.org/zim/zimit/publicdomainrecipes.com_en_all_2026-11.zim) | 17 MB | 2026-11 | A small collection of simple recipes. |
 
-### Building, energy and repair
+## Building, energy and repair
 
 | Download | Size | Version | What is inside |
 |---|---:|---|---|
@@ -79,13 +64,13 @@ With more space, add iFixit, Appropedia and one of the Wikipedia files.
 | [Electronics Q&A](https://download.kiwix.org/zim/stack_exchange/electronics.stackexchange.com_en_all_2026-10.zim) | 4.3 GB | 2026-10 | Circuits, batteries, power supplies and repair. |
 | [WikiCiv](https://download.kiwix.org/zim/other/wikiciv_en_all_maxi_2025-11.zim) | 5 MB | 2025-11 | A small wiki about making basic technology from raw materials. |
 
-### Radio
+## Radio
 
 | Download | Size | Version | What is inside |
 |---|---:|---|---|
 | [Amateur Radio Q&A](https://download.kiwix.org/zim/stack_exchange/ham.stackexchange.com_en_all_2026-10.zim) | 77 MB | 2026-10 | Antennas, propagation, radios and rules. |
 
-### Maps and places
+## Maps and places
 
 | Download | Size | Version | What is inside |
 |---|---:|---|---|
@@ -94,7 +79,7 @@ With more space, add iFixit, Appropedia and one of the Wikipedia files.
 | [Map of the world](https://download.kiwix.org/zim/maps/maps_en_all_2026-06.zim) | 77.7 GB | 2026-06 | Offline map with roads and landmarks. Single countries are in the [Kiwix maps folder](https://download.kiwix.org/zim/maps/). |
 | [Wikivoyage](https://download.kiwix.org/zim/wikivoyage/wikivoyage_en_all_maxi_2026-12.zim) | 1.1 GB | 2026-12 | Travel guide with towns, transport and local phrases. |
 
-### General knowledge
+## General knowledge
 
 | Download | Size | Version | What is inside |
 |---|---:|---|---|
@@ -104,13 +89,13 @@ With more space, add iFixit, Appropedia and one of the Wikipedia files.
 | [Wikipedia without pictures](https://download.kiwix.org/zim/wikipedia/wikipedia_en_all_nopic_2026-06.zim) | 52.7 GB | 2026-06 | Every article, full text. |
 | [Wikipedia with pictures](https://download.kiwix.org/zim/wikipedia/wikipedia_en_all_maxi_2026-12.zim) | 130.0 GB | 2026-12 | Everything. |
 
-### Very large
+## Very large
 
 | Download | Size | Version | What is inside |
 |---|---:|---|---|
 | [Survivor Library](https://download.kiwix.org/zim/zimit/survivorlibrary.com_en_all_2026-09.zim) | 220.3 GB | 2026-09 | A very big collection of old books about crafts, farming, medicine and industry before modern technology. |
 
-### Videos
+## Videos
 
 | Download | Size | Version | What is inside |
 |---|---:|---|---|
@@ -119,13 +104,3 @@ With more space, add iFixit, Appropedia and one of the Wikipedia files.
 | [Canadian Prepper: winter](https://download.kiwix.org/zim/videos/canadian-prepper_en_winterprepping_2026-08.zim) | 1.3 GB | 2026-08 | Videos about surviving in winter. |
 
 <!-- /files -->
-
-## Good to know
-
-- Open every file once while you still have internet, so you know that it works.
-- Add `.sha256` to the end of a link to get its checksum, or `.torrent` to download it by torrent.
-- Files over 4 GB do not fit on a memory card with the FAT32 format. Use exFAT.
-- I did not read all of these books. Some are old, and old medical and canning advice can be dangerous. Compare it with a newer source.
-- Kiwix replaces files with newer versions, so a link can stop working. `python3 update.py` finds the new versions and writes the tables again.
-
-The rights to each file belong to its authors.
